@@ -1,0 +1,3 @@
+This project is designed to practice and showcase the process of Exploratory Data Analysis (EDA) using Python and R. EDA is the first step in data analysis, where we explore datasets to uncover underlying patterns, relationships, and anomalies.
+
+The project focuses on cleaning, transforming, and visualizing data to gain insights. We will use popular Python and R libraries such as Pandas, Matplotlib, GGPlot2, DPlyr and Scikit-learn to perform tasks like data cleaning, feature engineering, statistical analysis, and creating visualizations.
